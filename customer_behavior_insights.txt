@@ -1,0 +1,18 @@
+CUSTOMER BEHAVIOR ANALYSIS - BUSINESS INSIGHTS
+=======================================================
+
+1. Total customers analyzed: 500
+2. Most preferred product category: Electronics (129 customers).
+3. Highest spending score: Cluster 1 with average score 82.71.
+4. Highest purchase frequency: Cluster 1 with average frequency 24.81.
+5. Highest average order value: Cluster 2 with average order value Rs. 12213.43.
+
+RECOMMENDATIONS
+-------------------------------------------------------
+- Use loyalty programs to encourage repeat purchases.
+- Create targeted offers based on customer spending behavior.
+- Promote popular product categories through relevant campaigns.
+- Develop re-engagement campaigns for customers with older recency.
+- Offer personalized recommendations based on customer preferences.
+
+Note: This project uses a simulated customer dataset.

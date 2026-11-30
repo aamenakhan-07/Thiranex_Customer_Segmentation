@@ -1,0 +1,17 @@
+CUSTOMER SEGMENTATION - VISUALIZATION REPORT
+=======================================================
+
+Total customers visualized: 500
+Number of customer clusters: 3
+Number of product categories: 5
+
+Charts Generated:
+1. Customer Segment Distribution
+2. Annual Income vs Spending Score
+3. Product Category Preferences
+4. Purchase Frequency by Segment
+5. Average Order Value by Segment
+6. Spending Level Distribution
+7. Customer Clusters using PCA
+
+Note: Dataset contains simulated customer information.
